@@ -9,4 +9,4 @@
 
 <p align="center">
 
-<img src="https://media.discordapp.net/attachments/1514969642941022250/1581303354271727758/Untitled1771_20261211231110.png?ex=6b1e9f02&is=6b1d4d82&hm=1a161cbd4ce3fb884aa5e750babbea2c7edf189c9d37cf73c37c09de154a2fff&format=webp&quality=lossless" width="900"/>
+<img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/cee0cda9-1b34-42e7-9a3b-f9c3fdc9797f/udlvj.gif/v1/fill/w_627,h_557/new_project_75a725e_ezgif_com_effects_by_daintymwinii2_dniyzg2-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NTU3IiwicGF0aCI6Ii91L2NlZTBjZGE5LTFiMzQtNDJlNy05YTNiLWY5YzNmZGM5Nzk3Zi91ZGx2ai5naWYiLCJ3aWR0aCI6Ijw9NjI3In1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.t2246ESslDX8d3FQexFEyZJaxTqTE4FWo-htLnvUiuA" width="900"/>
