@@ -1,14 +1,11 @@
 
-<h5 align="center">
-  
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Splash&size=28&duration=6000&pause=1000&color=9B1138&width=435&lines=.+.+.;USELESS...+WORTHLESS...+;FRACTURED...+BROKEN...+;FEEL+G...+O+...+O+...+D+...)](https://git.io/typing-svg)
-
-<p align="center">
-  
-<img src="https://media.tenor.com/y6X4oHdrUWIAAAAi/hatred-block-tales.gif" width="150"/>
 <p align="center"> 
   <img src="https://64.media.tumblr.com/192ff15a9910ff61d169096e17601a1c/3f253845fac1a5d4-b8/s2048x3072/95cd16153d64a9ac0a20292485ef5a82b3873425.pnj" width="660" />
   
+  <h5 align="center">
+  
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Splash&size=28&duration=6000&pause=1000&color=9B1138&width=435&lines=.+.+.;USELESS...+WORTHLESS...+;FRACTURED...+BROKEN...+;FEEL+G...+O+...+O+...+D+...)](https://git.io/typing-svg)
+
 <p align="center">
 <img src="https://64.media.tumblr.com/9c07562e8d44ca6562b9fa8b4e4bcd46/c406d4852585ec68-70/s2048x3072/517c1f7cff7577dd1ef14c393ee03bd365cddd6c.jpg" width="510" />
   
@@ -51,6 +48,10 @@ $${\color{#941919}\space I\space wont\space defend\space anyone\space unless\spa
 <div align="center">
   <img src="https://media.discordapp.net/attachments/1427607245717377105/1582133858428784831/New_Project_75A725E-ezgif.com-effects.gif?ex=6b2a363a&is=6b28e4ba&hm=43072befb1811a291c0a184051fabc987bf9a32ad6506e525b61fb1b2c34947f" width="510" />
 </div>
+
+<p align="center">
+  
+<img src="https://media.tenor.com/y6X4oHdrUWIAAAAi/hatred-block-tales.gif" width="150"/>
 
 
 </details> </div>
