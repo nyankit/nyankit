@@ -35,6 +35,8 @@ $${\color{#AD1F1F}If\space i\space dont\space respond\space i'm\space probably\s
 
 $${\color{#AD1F1F}TFC\space fans\space IWVEC\space unless\space friends\space please.\space or\space just\space DNI.\space /srs.}$$
 
+$${\color{#AD1F1F}I\space dislike\space what\space has\space happened\space it\space was\space predicament..}$$
+
 $${\color{#AD1F1F}C+H\space freely\space even\space if\space on\space DNI\space or\space other\space unless\space i'm\space with\space my\space friends.}$$
 
 $${\color{#941919}Please\space do\space not\space involve\space me\space on\space these\space dumb\space situations/dramas.}$$
