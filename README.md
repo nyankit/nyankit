@@ -18,8 +18,8 @@
 
 <p align="center">
   <a href="https://poisonedritualx.straw.page/">🇸‌🇹‌🇷‌🇦‌🇼‌🇵‌🇦‌🇬‌🇪‌</a>  ♡
-  <a href="https://guns.lol/nyankitatu">🇬‌🇺‌🇳‌🇸‌.🇱‌🇴‌🇱‌</a>  
-<a href="https:///bottleofmilkchan.atabook.org/">
+  <a href="https://guns.lol/nyankitatu">🇬‌🇺‌🇳‌🇸‌.🇱‌🇴‌🇱‌</a>  ♡  
+<a href="https:///bottleofmilkchan.atabook.org/">🇦‌🇹‌🇦‌</a>
 
 </div>
 
